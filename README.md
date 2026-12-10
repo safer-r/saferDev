@@ -1,4 +1,4 @@
-# saferDev <a href="https://safer-r.github.io/saferDev/"></a>
+# saferDev <a href="https://safer-r.github.io/saferDev/">[<img src="man/figures/saferDev.png" align="right" height="140" />](https://safer-r.github.io/saferDev/)</a></a>
 
 <br />
 
