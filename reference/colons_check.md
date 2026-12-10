@@ -234,7 +234,7 @@ fun1_safer # corrected function
 #>     y <- base::mean(x)
 #>     base::return(y)
 #> }
-#> <environment: 0x6235c3377f88>
+#> <environment: 0x58e310c3dbf8>
 # Write the corrected function in the fun1_safer.R file of a new temporary folder:
 tempo_dir <- base::tempfile(pattern = "dir", tmpdir = base::tempdir(check = FALSE),
     fileext = "")
@@ -249,7 +249,7 @@ saferDev::colons_check(x = fun1, export = TRUE, out_path = tempo_dir, safer_chec
 #> 3    mean        y <- 
 #> 
 #> MODIFIED CODE EXPORTED IN:
-#> /tmp/RtmpQNRq2A/dir1104737e2dfc/fun1_safer.R
+#> /tmp/Rtmpu9c57f/dir13904647d1a3/fun1_safer.R
 #> 
 base::unlink(x = tempo_dir, recursive = TRUE, force = FALSE, expand = TRUE) # folder removed
 ```

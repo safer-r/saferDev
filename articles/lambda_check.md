@@ -218,7 +218,7 @@ lambda_check(
     ## 1    \(z)        function(x){ base::sapply(X = 1:3, FUN = \(y){ y * 2 }) ; base::lapply(X = x, FUN = \(z) z + 1) }
 
     ## MODIFIED CODE EXPORTED IN:
-    ## /tmp/RtmpQyi05a/dir15ab541291a8/fun2_safer.R
+    ## /tmp/Rtmpjl4A1l/dir187661a6e59f/fun2_safer.R
 
 ``` r
 

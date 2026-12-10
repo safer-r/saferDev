@@ -72,12 +72,13 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="saferdev-">saferDev <a href="https://safer-r.github.io/saferDev/" class="external-link"></a><a href="https://safer-r.github.io/saferDev/" class="external-link"><img src="reference/figures/saferDev.png" align="right" height="140"></a>
+<div class="page-header"><h1 id="saferdev-">saferDev <a href="https://safer-r.github.io/saferDev/" class="external-link"></a>
 <a class="anchor" aria-label="anchor" href="#saferdev-"></a>
 </h1></div>
 <p><br></p>
 <!-- badges: start -->
 
+<!-- badges: end -->
 <p><br></p>
 <div class="section level2">
 <h2 id="table-of-contents">Table of contents<a class="anchor" aria-label="anchor" href="#table-of-contents"></a>
@@ -109,8 +110,8 @@
 <p><br></p>
 <table class="table">
 <colgroup>
-<col width="50%">
-<col width="50%">
+<col width="7%">
+<col width="92%">
 </colgroup>
 <thead><tr>
 <th align="left">Function</th>
@@ -119,27 +120,27 @@
 <tbody>
 <tr>
 <td align="left"><strong>all_args_here()</strong></td>
-<td align="left">Check that all the functions used inside a function are written with all their arguments. For instance: <code>base::paste0(letters[1:2], collapse = NULL, recycle0 = FALSE)</code> and not <code>base::paste0(letters[1:2])</code>. Print a table-like message of the detected function calls with their missing arguments, and return a corrected version of the submitted function, if any.</td>
+<td align="left">Check that all the functions used inside a function are written with all their arguments. For instance: <code>base::paste0(letters[1:2], collapse = NULL, recycle0 = FALSE)</code> and not <code>base::paste0(letters[1:2])</code>.</td>
 </tr>
 <tr>
 <td align="left"><strong>arg_check()</strong></td>
-<td align="left">Check the expected features of an argument: class (compared exactly, e.g., <code>c("matrix", "array")</code> for a matrix), type, mode, length, allowed values, and for numeric values: proportions, negative values, infinite values and integers stored as double. The problems are returned as a text, not raised as errors (except for an argument made of <code>NA</code> only).</td>
+<td align="left">Check the expected features of an argument: class, type, mode, length, allowed values. Additonal possible checks for numeric values: proportions, negative values, infinite values and integers stored as double.</td>
 </tr>
 <tr>
 <td align="left"><strong>colons_check()</strong></td>
-<td align="left">Check that the functions called inside a function are preceded by their package (e.g., <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">base::mean()</a></code> and not <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code>). Print a table-like message of the calls without prefix, if any, and return a corrected version of the submitted function, where <code>&lt;package&gt;::</code> is added before the basic R functions (base, stats, graphics, grDevices, utils, datasets and methods packages); the other calls are only reported.</td>
+<td align="left">Check that the functions called inside a function are preceded by their package (e.g., <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">base::mean()</a></code> and not <code><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean()</a></code>).</td>
 </tr>
 <tr>
 <td align="left"><strong>curly_bracket_check()</strong></td>
-<td align="left">Check that the bodies of the <code>if</code>/<code>else</code>, <code>for</code>, <code>while</code>, <code>repeat</code> and <code>function</code> constructs are delimited by curly brackets <code><a href="https://rdrr.io/r/base/Paren.html" class="external-link">{ }</a></code>. Print a table-like message of the problematic lines, if any, and return a corrected version of the submitted function.</td>
+<td align="left">Check that the bodies of the <code>if</code>/<code>else</code>, <code>for</code>, <code>while</code>, <code>repeat</code> and <code>function</code> constructs are delimited by curly brackets <code><a href="https://rdrr.io/r/base/Paren.html" class="external-link">{ }</a></code>. </td>
 </tr>
 <tr>
 <td align="left"><strong>env_check()</strong></td>
-<td align="left">Check whether the object names of an environment (by default, the one calling <code><a href="reference/env_check.html">env_check()</a></code>) are also present in the frames of the calling functions and in the environments of the search path (global environment, attached packages), where objects of the same name could be confused.</td>
+<td align="left">Check whether the object names of an environment are also present in the frames of the calling functions and in the environments of the search path (global environment, attached packages), where objects of the same name could be confused.</td>
 </tr>
 <tr>
 <td align="left"><strong>for_loop_nb_check()</strong></td>
-<td align="left">Check the sequence expression of every <code>for</code> loop of a function. If the number of iterations is not fixed by the writing itself (e.g., <code>1:length(x)</code>), a checking line is added before the loop, which issues a warning at execution if the sequence is empty, contains <code>NA</code> or infinite values, has a single value, has only negative values, or starts decreasing (first value greater than the second). Print a table-like message of the problematic lines, if any, and return a corrected version of the submitted function.</td>
+<td align="left">Check the sequence expression of every <code>for</code> loop of a function. If the number of iterations is not fixed by the writing itself (e.g., <code>1:length(x)</code>), a checking line is added before the loop, which issues a warning at execution if the sequence is empty, contains <code>NA</code> or infinite values, has a single value, has only negative values, or starts decreasing (first value greater than the second). </td>
 </tr>
 <tr>
 <td align="left"><strong>get_message()</strong></td>
@@ -155,7 +156,7 @@
 </tr>
 <tr>
 <td align="left"><strong>lambda_check()</strong></td>
-<td align="left">Check that no lambda function is written with the <code>\(x)</code> shorthand (like <code>\(x) x * 2</code>), and replace it by the standard <code>function(x)</code> writing. Print a table-like message of the problematic lines, if any, and return a corrected version of the submitted function. Warning: the <code>\(x)</code> writing can only be seen in a function that carries its source references (attribute <code>srcref</code>).</td>
+<td align="left">Check that no lambda function is written with the <code>\(x)</code> shorthand (like <code>\(x) x * 2</code>), and replace it by the standard <code>function(x)</code> writing.</td>
 </tr>
 <tr>
 <td align="left"><strong>report()</strong></td>
@@ -163,11 +164,11 @@
 </tr>
 <tr>
 <td align="left"><strong>super_assign_check()</strong></td>
-<td align="left">Check that the superassignment operators <code>&lt;&lt;-</code> and <code>-&gt;&gt;</code> are not used in a function. Return an error with a table of the problematic lines, if any, since these operators are not allowed in safer-r functions.</td>
+<td align="left">Check that the superassignment operators <code>&lt;&lt;-</code> and <code>-&gt;&gt;</code> are not used in a function.</td>
 </tr>
 <tr>
 <td align="left"><strong>true_false_check()</strong></td>
-<td align="left">Check that the <code>TRUE</code> and <code>FALSE</code> logical constants are written in full, and not abbreviated as <code>T</code> or <code>F</code>, which can be overwritten by the user. Print a table-like message of the problematic lines, if any, and return a corrected version of the submitted function.</td>
+<td align="left">Check that the <code>TRUE</code> and <code>FALSE</code> logical constants are written in full, and not abbreviated as <code>T</code> or <code>F</code>.</td>
 </tr>
 </tbody>
 </table>
@@ -206,7 +207,7 @@
 </h2>
 <p>If you are using functions of <em>saferDev</em>, please cite:</p>
 <blockquote>
-<p>Wang H, Han Y, Legras M, Millot GA (2026). <em>The R saferDev package</em>. <a href="https://github.com/safer-r/saferDev/" class="external-link uri">https://github.com/safer-r/saferDev/</a>.</p>
+<p>Wang H, Han Y, Legras M, Millot GA (2026). <em>The R saferDev package</em>. <a href="https://github.com/safer-r/saferDev/" class="external-link">https://github.com/safer-r/saferDev/</a>.</p>
 </blockquote>
 <p><br></p>
 </div>

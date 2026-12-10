@@ -149,7 +149,7 @@ fun2_safer <- saferDev::lambda_check(x = fun2, export = FALSE, out_path = NULL,
 #> 
 fun2_safer # corrected function
 #> function(x){ base::sapply(X = 1:3, FUN = function(y){ y * 2 }) }
-#> <environment: 0x6235c1d0ef78>
+#> <environment: 0x58e3103fa1f8>
 # A backslash followed by ( in a string, a raw string, a comment or a backquoted name
 # is not a lambda writing: not reported, not modified.
 code3 <- base::paste0(
@@ -180,7 +180,7 @@ saferDev::lambda_check(x = fun2, export = TRUE, out_path = tempo_dir, safer_chec
 #> 1    \(y)        function(x){ base::sapply(X = 1:3, FUN = \(y){ y * 2 }) }
 #> 
 #> MODIFIED CODE EXPORTED IN:
-#> /tmp/RtmpQNRq2A/dir11045221b37e/fun2_safer.R
+#> /tmp/Rtmpu9c57f/dir139065cdd6be/fun2_safer.R
 #> 
 base::unlink(x = tempo_dir, recursive = TRUE, force = FALSE, expand = TRUE) # folder removed
 ```

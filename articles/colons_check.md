@@ -222,7 +222,7 @@ saferDev::colons_check(
     ## 3    sum     
 
     ## MODIFIED CODE EXPORTED IN:
-    ## /tmp/RtmptEGmZo/dir14072e4e0633/fun2_safer.R
+    ## /tmp/RtmpMSvZoy/dir16b4745b8b4d/fun2_safer.R
 
 ``` r
 

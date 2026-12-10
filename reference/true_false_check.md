@@ -167,7 +167,7 @@ fun2_safer # corrected function
 #>         base::return(x)
 #>     }
 #> }
-#> <environment: 0x6235c62e0e80>
+#> <environment: 0x58e30ccda798>
 # Write the corrected function in the fun2_safer.R file of a new temporary folder:
 tempo_dir <- base::tempfile(pattern = "dir", tmpdir = base::tempdir(check = FALSE), fileext = "")
 base::dir.create(path = tempo_dir, showWarnings = TRUE, recursive = FALSE, mode = "0777")
@@ -182,7 +182,7 @@ saferDev::true_false_check(x = fun2, export = TRUE, out_path = tempo_dir, safer_
 #> 3    T       if (x == T) {
 #> 
 #> MODIFIED CODE EXPORTED IN:
-#> /tmp/RtmpQNRq2A/dir11047667486d/fun2_safer.R
+#> /tmp/Rtmpu9c57f/dir13901a023b99/fun2_safer.R
 #> 
 base::unlink(x = tempo_dir, recursive = TRUE, force = FALSE, expand = TRUE) # folder removed
 ```
