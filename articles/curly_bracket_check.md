@@ -304,7 +304,7 @@ curly_bracket_check(
     ## 9    function        base::sapply(X = 1:3, FUN = function(y) y * 2)
 
     ## MODIFIED CODE EXPORTED IN:
-    ## /tmp/RtmpX1Jtw4/dir17025a8b795/fun2_safer.R
+    ## /tmp/RtmpPn4jiO/dir10b2469651fa/fun2_safer.R
 
 ``` r
 

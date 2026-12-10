@@ -294,7 +294,7 @@ fun1_safer # corrected function
 #> {
 #>     base::paste0(x, "a", collapse = NULL, recycle0 = FALSE)
 #> }
-#> <environment: 0x58e30c4c5270>
+#> <environment: 0x5b9ed0558578>
 # Write the table (res.tsv) and the corrected function (fun1_safer.R) in a new temporary folder:
 tempo_dir <- base::tempfile(pattern = "dir", tmpdir = base::tempdir(check = FALSE), fileext = "")
 base::dir.create(path = tempo_dir, showWarnings = TRUE, recursive = FALSE, mode = "0777")
@@ -304,10 +304,10 @@ saferDev::all_args_here(x = fun1, table_export = TRUE, fun_export = TRUE, out_pa
 #> 
 #> INSIDE fun1(), ARGUMENTS ARE MISSING.
 #> RESULT EXPORTED IN:
-#> /tmp/Rtmpu9c57f/dir13905cebbedf/res.tsv
+#> /tmp/RtmpOJnO81/dird706f9508cf/res.tsv
 #> 
 #> MODIFIED CODE EXPORTED IN:
-#> /tmp/Rtmpu9c57f/dir13905cebbedf/fun1_safer.R
+#> /tmp/RtmpOJnO81/dird706f9508cf/fun1_safer.R
 #> 
 base::unlink(x = tempo_dir, recursive = TRUE, force = FALSE, expand = TRUE) # folder removed
 ```

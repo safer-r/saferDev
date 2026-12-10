@@ -163,7 +163,7 @@ fun2_safer # corrected function
 #>     if (x > 1) 
 #>         { base::return(x) }
 #> }
-#> <environment: 0x58e311436a58>
+#> <environment: 0x5b9ed505a3d0>
 # Write the corrected function in the fun2_safer.R file of a new temporary folder:
 tempo_dir <- base::tempfile(pattern = "dir", tmpdir = base::tempdir(check = FALSE), fileext = "")
 base::dir.create(path = tempo_dir, showWarnings = TRUE, recursive = FALSE, mode = "0777")
@@ -178,7 +178,7 @@ saferDev::curly_bracket_check(x = fun2, export = TRUE, out_path = tempo_dir, saf
 #> 3    if      if (x > 1) 
 #> 
 #> MODIFIED CODE EXPORTED IN:
-#> /tmp/Rtmpu9c57f/dir13901f18f6f4/fun2_safer.R
+#> /tmp/RtmpOJnO81/dird70607918a6/fun2_safer.R
 #> 
 base::unlink(x = tempo_dir, recursive = TRUE, force = FALSE, expand = TRUE) # folder removed
 ```
