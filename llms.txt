@@ -125,6 +125,8 @@ Genomes team, Institut Pasteur, Paris, France
 [GLM-5.3](https://docs.z.ai/guides/llm/glm-5.3), hosted at Institut
 Pasteur, Paris, France
 
+[Claude](https://claude.ai), Institut Pasteur account, Paris, France
+
 [Gael A. Millot](https://github.com/gael-millot), Bioinformatics and
 Biostatistics Hub, Institut Pasteur, Paris, France
 
@@ -140,6 +142,7 @@ including:
 - [GitHub](https://github.com/)
 - [rworkflows](https://github.com/neurogenomics/rworkflows)
 - [ggplot2](https://ggplot2.tidyverse.org/)
+- [Claude](https://claude.ai)
 - [opencode](https://opencode.ai/)
 - [GLM-5.3](https://docs.z.ai/guides/llm/glm-5.3)
 
